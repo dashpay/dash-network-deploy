@@ -7,6 +7,8 @@
 
 ## Introduction
 
+## This tool has been retired and superseded by dashpay/dash-network-go
+
 This tool assists in deploying and managing Dash networks.
 
 There are two regular available networks: `testnet` and `mainnet`.
