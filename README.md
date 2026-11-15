@@ -5,8 +5,6 @@
 [![Release Date](https://img.shields.io/github/release-date/dashevo/dash-network-deploy)](https://img.shields.io/github/release-date/dashevo/dash-network-deploy)
 [![standard-readme compliant](https://img.shields.io/badge/readme%20style-standard-brightgreen)](https://github.com/RichardLitt/standard-readme)
 
-## Introduction
-
 ## This tool has been retired and superseded by dashpay/dash-network-go
 
 This tool assists in deploying and managing Dash networks.
